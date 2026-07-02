@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "210418428178",
+    "project_id": "uas-mobile-akademik",
+    "storage_bucket": "uas-mobile-akademik.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:210418428178:android:3e12d72eb497da17df2bcb",
+        "android_client_info": {
+          "package_name": "com.example.uas_mobile_akademik"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBX-1BBbAq5EgLn6n_R8-4NG3EijZHvNyM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
